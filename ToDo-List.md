@@ -1,14 +1,18 @@
 Implementations:
-- **[Saeid, Jiayi] Impose CoM constraints in graph generation**
-- **[Saeid] Graph pruning with environment change (obstacles)**
-- [Saeid, Jiayi] Consider slope inclinations
-- [Saeid, Jiayi] Compare against A*, MIP
-- [Jiayi] Environment Generation (Gazebo world)
-- [Jiayi] Plan feasibility in simulation, may disable collision check in gazebo
-- **[Jiayi] Sl1M starting from left foot**
+
+Current Goal: Complete Pipeline
+
+- **[Saeid, Jiayi] Impose CoM constraints in graph generation**    18th-21th September
+- **[Saeid] Graph pruning with environment change (obstacles)**    21st, 22nd September 
+- [Saeid, Jiayi] Consider slope inclinations       
+- [Saeid] Yaw (path rotation)                 
+- [Saeid, Jiayi] Compare against A*, Mixed-integer (Metric: Convergence rate, Computation time)                           
+- **[Jiayi] Environment Generation (Gazebo world)**                14th 15th September
+- [Jiayi] Plan feasibility in simulation, may disable collision check in gazebo  14th 15th September 
+- **[Jiayi] Sl1M starting from left foot**                         18th-21st September
 - [Jiayi] Sl1M consider slope inclinations 
 
 Draft writing
-- Concept Figure (@Saeid: Graph visualization)
-- Related work (A*, MIP, SL1M)
+- Concept Figure (@Saeid: Graph visualization) 
+- Related work (A*, Mixed-integer, SL1M) 
 - Comparison Scenarios (maybe large environment), computation statistics
