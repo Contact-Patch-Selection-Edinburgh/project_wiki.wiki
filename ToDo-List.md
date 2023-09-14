@@ -1,4 +1,5 @@
-- **[Saeid] Impose CoM constraints in graph generation **
+Implementations:
+- **[Saeid] Impose CoM constraints in graph generation**
 - **[Saeid] Graph pruning with environment change (obstacles)**
 - [Saeid] Consider slope inclinations
 - [Saeid] Compare against A*, MIP
