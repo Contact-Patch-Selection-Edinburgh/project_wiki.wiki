@@ -8,6 +8,7 @@ Implementations:
 - **[Jiayi] Sl1M starting from left foot**
 - [Jiayi] Sl1M consider slope inclinations 
 
-Paper writing
+Draft writing
+- Concept Figure (@Saeid: Graph visualization)
 - Related work (A*, MIP, SL1M)
 - Comparison Scenarios (maybe large environment), computation statistics
