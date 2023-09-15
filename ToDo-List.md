@@ -12,6 +12,7 @@ Current Goal: Complete Pipeline
 - **[Jiayi] Plan feasibility in simulation, may disable collision check in gazebo**  14th 15th September 
 - **[Jiayi] Sl1M starting from left foot**                         18th-21st September
 - [Jiayi] Sl1M consider slope inclinations 
+- **[Jiayi] Save modified urdf talos 6 in github**
 
 Draft writing
 - Concept Figure (@Saeid: Graph visualization) 
