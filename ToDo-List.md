@@ -8,7 +8,8 @@ Current Goal: Complete Pipeline
 - [Saeid] Yaw (path rotation)                 
 - [Saeid, Jiayi] Compare against A*, Mixed-integer (Metric: Convergence rate, Computation time)                           
 - ~**[Jiayi] Environment Generation (Gazebo world)**                14th 15th September~
-- **[Jiayi/Saeid] Decide and implement frame transformation between planning and simulation, use base_footprint as stationary frame**      15th September
+- ~**[Jiayi/Saeid] Decide and implement frame transformation between planning and simulation, use base_footprint as stationary frame**      15th September~
+- **[Saeid/Jiayi] Avoid footstep on the edge of the surface (seems like we have small patches)**
 - **[Jiayi] Plan feasibility in simulation, may disable collision check in gazebo**  14th 15th September 
 - **[Jiayi] Sl1M starting from left foot**                         18th-21st September
 - [Jiayi] Sl1M consider slope inclinations 
