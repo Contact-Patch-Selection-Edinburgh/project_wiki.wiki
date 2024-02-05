@@ -1,22 +1,5 @@
-Implementations:
+To Do/Discuss/Decide:
 
-Current Goal: Complete Pipeline
+1. Find a stable version of the planning code (the output need to be consistent with my code) and test it on the complex environment, and check why the simulation fails (Not working on this for a while, forgot about exactly why it fails on the complex environment). Previously, there were two issues: 1) we got too small contact patches at the border of the surface (need to filter out), 2) sometimes, it makes a footstep with large "height" changes
 
-- **[Saeid, Jiayi] Impose CoM constraints in graph generation**    18th-21th September
-- **[Saeid] Graph pruning with environment change (obstacles)**    21st, 22nd September 
-- [Saeid, Jiayi] Consider slope inclinations       
-- [Saeid] Yaw (path rotation)                 
-- [Saeid, Jiayi] Compare against A*, Mixed-integer (Metric: Convergence rate, Computation time)                           
-- ~**[Jiayi] Environment Generation (Gazebo world)**                14th 15th September~
-- ~**[Jiayi/Saeid] Decide and implement frame transformation between planning and simulation, use base_footprint as stationary frame**      15th September~
-- ~**[Saeid] Add more problem setup (first stance foot and its location) in the pickled file**~
-- [Saeid/Jiayi] Avoid footstep on the edge of the surface (seems like we have small patches)
-- **[Jiayi] Plan feasibility in simulation, may disable collision check in gazebo**  14th 15th September 
-- **[Jiayi] Sl1M starting from left foot**                         18th-21st September
-- [Jiayi] Sl1M consider slope inclinations 
-- ~**[Jiayi] Save modified urdf talos 6 in github**~
-
-Draft writing
-- Concept Figure (@Saeid: Graph visualization) 
-- Related work (A*, Mixed-integer, SL1M) 
-- Comparison Scenarios (maybe large environment), computation statistics
+2. The robot's actually reachability is limited. It cannot make very large footsteps that implied by the reachability polytope. Therefore, should we enlarge urdf of robot to generate more diverse motions in simulation, or we should shrink the reachability polytope to ease the future robot exp tuning?
